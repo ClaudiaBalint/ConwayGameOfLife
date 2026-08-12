@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ConwaysGameOfLifeTestSuite/ConwaysGameOfLifeTestSuite.csproj" />
+  <Project Path="ConwayGameOfLife.csproj" />
+</Solution>
